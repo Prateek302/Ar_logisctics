@@ -115,5 +115,5 @@ export const clientLogos: [string, string][] = [
   ['Bajaj Electricals', '/assets/clients/bajaj-electricals.jpg'],
   ['Wipro', '/assets/clients/wipro.png'],
   ['Usha', '/assets/clients/usha.png'],
-  ['XP India', '/assets/clients/xp-india.jpg'],
+  ['XP India', '/assets/clients/XP-india.jpg'],
 ]
