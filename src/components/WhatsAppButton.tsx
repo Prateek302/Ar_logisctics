@@ -15,7 +15,7 @@ import { Icon } from './Icon'
 export function WhatsAppButton() {
   const phoneNumber = '918872284340'
   const message = encodeURIComponent(
-    'Hi AR Logistics Solutions, I would like to enquire about your logistics and transportation services. Please share more details.'
+    '👋 Hi AR Logistics Solutions! 🚛📦\n\nI am interested in your logistics and transportation services. 😊\n\nCould you please share more details about your services and pricing? Thank you! 🙏'
   )
 
   return (
@@ -25,6 +25,7 @@ export function WhatsAppButton() {
       aria-label="Chat with AR Logistics on WhatsApp"
       target="_blank"
       rel="noopener noreferrer"
+      style={{ color: '#25D366' }}
     >
       <Icon name="whatsapp" size={26} />
       <span>Chat with us</span>
