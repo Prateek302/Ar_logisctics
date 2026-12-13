@@ -10,7 +10,7 @@ export function About() {
         kicker="ABOUT AR LOGISTICS"
         title="Experience that moves business forward."
         body="A professionally led logistics organisation delivering comprehensive coverage and service excellence across Punjab."
-        image="/assets/warehouse.png"
+        image="/assets/warehouse.gif"
       />
 
       <section className="section wrap about-intro">
