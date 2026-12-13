@@ -91,7 +91,7 @@ export function Contact() {
     <div className="map-grid">
       <iframe
         src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
-        width="100%"
+        width="80%"
         height="350"
         style={{ border: 0, display: "block" }}
         allowFullScreen
