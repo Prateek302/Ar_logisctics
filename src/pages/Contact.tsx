@@ -75,17 +75,35 @@ export function Contact() {
 
       <section className="map-section wrap">
         <div className="map-placeholder">
-          <div className="map-placeholder">
+          
+<div className="map-grid">
   <iframe
-    src="https://maps.google.com/maps?q=Nt8icUTVZysPZosj8&output=embed"
+    src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
     width="100%"
     height="350"
-    style={{ border: 0, display: "block", borderRadius: "16px" }}
+    style={{ border: 0, display: "block" }}
     allowFullScreen
     loading="lazy"
-    title="AR Logistics Office Location"
+    referrerPolicy="no-referrer-when-downgrade"
+    title="AR Logistics - 129 Batra Warehouse Road"
   />
 </div>
+
+<a
+  href="https://maps.app.goo.gl/Nt8icUTVZysPZosj8?g_st=ac"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{
+    display: "inline-block",
+    marginTop: "12px",
+    color: "inherit",
+    textDecoration: "none",
+    fontWeight: 600
+  }}
+>
+  View exact location on Google Maps →
+</a>
+          
           <span>
             <Icon name="location" size={34} />
           </span>
