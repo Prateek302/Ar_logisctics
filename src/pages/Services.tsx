@@ -11,7 +11,7 @@ export function Services() {
         kicker="OUR SERVICES"
         title="One partner. Every critical movement."
         body="Surface and air logistics supported by experienced professionals, connected operations and technology-enabled visibility."
-        image="/assets/hero-truck.png"
+        image="/assets/hero-truck.gif"
       />
 
       <section className="section wrap">
