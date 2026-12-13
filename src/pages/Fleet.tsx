@@ -33,7 +33,7 @@ export function Fleet() {
         {vehicles.map((v, i) => (
           <article className={`vehicle-card ${i === 4 ? 'featured' : ''}`} key={v[0]}>
             <div className="vehicle-visual">
-              <img src="/assets/fleet.png" alt={`${v[0]} commercial cargo vehicle`} />
+              <img src="/assets/fleet.gif" alt={`${v[0]} commercial cargo vehicle`} />
               <span>{v[3]}</span>
             </div>
             <div className="vehicle-copy">
