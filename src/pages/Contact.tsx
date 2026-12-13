@@ -74,45 +74,44 @@ export function Contact() {
       </section>
 
       <section className="map-section wrap">
-        <div className="map-placeholder">
+        
+<div className="map-placeholder">
           
-<div className="map-grid">
-  <iframe
-    src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
-    width="100%"
-    height="350"
-    style={{ border: 0, display: "block" }}
-    allowFullScreen
-    loading="lazy"
-    referrerPolicy="no-referrer-when-downgrade"
-    title="AR Logistics - 129 Batra Warehouse Road"
-  />
-</div>
+  <div className="map-grid">
+    <iframe
+      src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
+      width="100%"
+      height="350"
+      style={{ border: 0, display: "block" }}
+      allowFullScreen
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+      title="AR Logistics - 129 Batra Warehouse Road"
+    />
+  </div>
+          
+  <a
+    href="https://maps.app.goo.gl/Nt8icUTVZysPZosj8?g_st=ac"
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{ color: "inherit", textDecoration: "none" }}
+  >
+    <span>
+      <Icon name="location" size={34} />
+    </span>
+  </a>
 
-<a
-  href="https://maps.app.goo.gl/Nt8icUTVZysPZosj8?g_st=ac"
-  target="_blank"
-  rel="noopener noreferrer"
-  style={{
-    display: "inline-block",
-    marginTop: "12px",
-    color: "inherit",
-    textDecoration: "none",
-    fontWeight: 600
-  }}
->
-  View exact location on Google Maps →
-</a>
-          
-          <span>
-            <Icon name="location" size={34} />
-          </span>
-          <div>
-            <strong>Office location</strong>
-            <p>Location details available on request</p>
-          </div>
-        </div>
-        <div>
+  <div>
+    <strong>Office location</strong>
+    <p>
+      129, Batra Warehouse Road, Godown Area,
+      Chandigarh Airport Area, Bhabat,
+      Punjab 140603
+    </p>
+  </div>
+</div>
+<div>
+  
           <span className="eyebrow">VISIT &amp; CONNECT</span>
           <h2>Let’s meet where business moves.</h2>
           <p>
