@@ -94,7 +94,7 @@ export function Contact() {
         width="80%"
         height="350"
         style={{ border: 0, display: "block" }}
-        allowFullScreen
+    
         loading="lazy"
         title="AR Logistics - 129 Batra Warehouse Road"
       />
