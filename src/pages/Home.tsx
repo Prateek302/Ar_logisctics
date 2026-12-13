@@ -29,7 +29,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
-        <img src="/assets/hero-truck.png" alt="A modern freight truck travelling at night" />
+        <img src="/assets/hero-truck.gif" alt="A modern freight truck travelling at night" />
         <div className="hero-shade"></div>
         <div className="wrap hero-content">
           <div className="hero-kicker">
