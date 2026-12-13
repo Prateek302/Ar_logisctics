@@ -100,9 +100,10 @@ export function Contact() {
       />
     </div>
 
-    <span>
+   /* <span>
       <Icon name="location" size={34} />
     </span>
+    */
 
     <div>
       <strong>Office location</strong>
