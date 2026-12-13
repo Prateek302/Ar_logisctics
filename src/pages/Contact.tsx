@@ -76,41 +76,47 @@ export function Contact() {
       <section className="map-section wrap">
         
 <div className="map-placeholder">
-          
-  <div className="map-grid">
-    <iframe
-      src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
-      width="100%"
-      height="350"
-      style={{ border: 0, display: "block" }}
-      allowFullScreen
-      loading="lazy"
-      referrerPolicy="no-referrer-when-downgrade"
-      title="AR Logistics - 129 Batra Warehouse Road"
-    />
-  </div>
-          
-  <a
-    href="https://maps.app.goo.gl/Nt8icUTVZysPZosj8?g_st=ac"
-    target="_blank"
-    rel="noopener noreferrer"
-    style={{ color: "inherit", textDecoration: "none" }}
-  >
+
+
+  
+    
+<a
+  href="https://maps.app.goo.gl/Nt8icUTVZysPZosj8?g_st=ac"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{ color: "inherit", textDecoration: "none", display: "block" }}
+>
+  <div className="map-placeholder">
+
+    <div className="map-grid">
+      <iframe
+        src="https://maps.google.com/maps?q=MR67%2BJ2C%2C+Bhabat%2C+Punjab&output=embed"
+        width="100%"
+        height="350"
+        style={{ border: 0, display: "block" }}
+        allowFullScreen
+        loading="lazy"
+        title="AR Logistics - 129 Batra Warehouse Road"
+      />
+    </div>
+
     <span>
       <Icon name="location" size={34} />
     </span>
-  </a>
 
-  <div>
-    <strong>Office location</strong>
-    <p>
-      129, Batra Warehouse Road, Godown Area,
-      Chandigarh Airport Area, Bhabat,
-      Punjab 140603
-    </p>
+    <div>
+      <strong>Office location</strong>
+      <p>
+        129, Batra Warehouse Road, Godown Area,
+        Chandigarh Airport Area, Bhabat,
+        Punjab 140603
+      </p>
+    </div>
+
   </div>
-</div>
+</a>
 <div>
+  
   
           <span className="eyebrow">VISIT &amp; CONNECT</span>
           <h2>Let’s meet where business moves.</h2>
