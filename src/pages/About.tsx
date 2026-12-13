@@ -59,7 +59,7 @@ export function About() {
 
       <section className="section wrap capability-layout">
         <div className="capability-image">
-          <img src="/assets/fleet.png" alt="Coordinated commercial vehicle fleet" />
+          <img src="/assets/fleet.gif" alt="Coordinated commercial vehicle fleet" />
         </div>
         <div>
           <SectionHead
