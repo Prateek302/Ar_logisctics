@@ -119,7 +119,7 @@ export function Home() {
       <section className="dark-section">
         <div className="wrap image-copy">
           <div className="image-panel">
-            <img src="/assets/warehouse.png" alt="Modern warehouse aisle" />
+            <img src="/assets/warehouse.gif" alt="Modern warehouse aisle" />
             <div className="image-stamp">
               <Icon name="shield" size={26} />
               <span>
