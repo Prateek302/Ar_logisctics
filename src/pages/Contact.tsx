@@ -75,17 +75,17 @@ export function Contact() {
 
       <section className="map-section wrap">
         <div className="map-placeholder">
-          <div className="map-grid">
-            <iframe
+          <div className="map-placeholder">
+  <iframe
     src="https://maps.google.com/maps?q=Nt8icUTVZysPZosj8&output=embed"
     width="100%"
     height="350"
-    style={{ border: 0, display: "block" }}
+    style={{ border: 0, display: "block", borderRadius: "16px" }}
     allowFullScreen
     loading="lazy"
-    title="Office Location"
+    title="AR Logistics Office Location"
   />
-          </div>
+</div>
           <span>
             <Icon name="location" size={34} />
           </span>
